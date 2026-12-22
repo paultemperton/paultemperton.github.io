@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paul Temperton: exploring the Bible through maps and data</title>
+<meta name="description" content="Interactive projects exploring the Bible through maps, data and visualisation.">
+<style>
+:root{--page:#EDF0F3;--panel:#F8F9FA;--ink:#15233F;--ink-2:#55607A;--rule:#C9CFD8;--accent:#2B59C3;
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;
+  --sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;color-scheme:light}
+@media (prefers-color-scheme: dark){:root{--page:#0F141D;--panel:#161D29;--ink:#E7EBF3;--ink-2:#A2ACBE;--rule:#2B3547;--accent:#7299F2;color-scheme:dark}}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);font-family:var(--sans);line-height:1.6}
+main{max-width:860px;margin:0 auto;padding:64px 22px 48px}
+h1{font-family:var(--serif);font-weight:400;font-size:clamp(2.2rem,5vw,3.4rem);line-height:1.05;margin:0;letter-spacing:-.015em}
+.tag{font-family:var(--serif);font-size:1.25rem;color:var(--ink-2);margin:.5rem 0 0}
+.intro{max-width:58ch;color:var(--ink-2);margin:1.6rem 0 2.6rem}
+h2{font-size:.85rem;font-weight:600;color:var(--ink-2);margin:0 0 12px;padding-top:14px;border-top:1px solid var(--rule)}
+.card{display:block;background:var(--panel);border:1px solid var(--rule);border-radius:10px;padding:22px 24px;color:inherit;text-decoration:none;transition:border-color .15s}
+.card:hover{border-color:var(--ink-2)}
+.card:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.card h3{font-family:var(--serif);font-weight:400;font-size:1.6rem;margin:0;line-height:1.2}
+.card p{margin:.45rem 0 0;color:var(--ink-2)}
+.card .go{display:inline-block;margin-top:14px;color:var(--accent);font-weight:600}
+.soon{margin-top:14px;padding:16px 24px;border:1px dashed var(--rule);border-radius:10px;color:var(--ink-2)}
+footer{margin-top:48px;padding-top:14px;border-top:1px solid var(--rule);font-size:.82rem;color:var(--ink-2)}
+</style>
+</head>
+<body>
+<main>
+  <h1>Paul Temperton</h1>
+  <p class="tag">Exploring the Bible through maps and data</p>
+  <p class="intro">Interactive projects that use open data, mapping and visualisation to look at the Bible as a connected whole: many writers, across many centuries, telling one story.</p>
+
+  <h2>Projects</h2>
+  <a class="card" href="one-story/">
+    <h3>One Story Across the Centuries</h3>
+    <p>How the New Testament draws on the Old. More than 66,000 cross-references with verse text side by side, plus fulfilment claims, messianic prophecies, typology and Christophanies.</p>
+    <span class="go">Explore the connections →</span>
+  </a>
+  <div class="soon">More projects to come, including maps of where each book was written.</div>
+
+  <footer>Scripture quotations from the Berean Standard Bible (public domain). Cross-reference data from OpenBible.info (CC BY 4.0).</footer>
+</main>
+</body>
+</html>
